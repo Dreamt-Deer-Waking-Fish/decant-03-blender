@@ -1,0 +1,55 @@
+{
+  "source": {
+    "distinct_counts": 71,
+    "end_below_fraction": 0.82687,
+    "end_proxy": 343.04,
+    "end_upper_proxy": 59.39,
+    "first_lower": 37,
+    "frames": 72,
+    "lowest_lip_mm": 165.623,
+    "max_basin_radius_mm": 87.54,
+    "min_surface_z_mm": 21.52,
+    "mode": "source",
+    "peak_deg": 86.0,
+    "start_proxy": 329.29,
+    "sustained_frames": 16
+  },
+  "rebake": {
+    "distinct_counts": 50,
+    "end_below_fraction": 0.0,
+    "end_proxy": 294.28,
+    "end_upper_proxy": 294.28,
+    "first_lower": null,
+    "frames": 72,
+    "lowest_lip_mm": 268.199,
+    "max_basin_radius_mm": 0,
+    "min_surface_z_mm": 167.24,
+    "mode": "answer",
+    "peak_deg": 17.0,
+    "start_proxy": 329.45,
+    "sustained_frames": 0
+  },
+  "reject_count": 20,
+  "preview": {
+    "frames": 72,
+    "seconds": 3,
+    "resolution": [
+      1152,
+      768
+    ],
+    "fps": 24,
+    "mean_mae": 1.5845,
+    "worst_mae": 1.7019,
+    "min_frame_psnr": 38.302,
+    "worst_frame": 58,
+    "adjacent_mae": [
+      0.001,
+      2.337
+    ],
+    "sha256": "bfdba814c51c532870f12febf042a134abb1b67466208e9bf9b10e82dc09d9da",
+    "bytes": 666317
+  },
+  "source_sha256": "e5d5faa3bc8b8a840c43478309a24b7bc2255d6a05cfabc793d25445f2444778",
+  "rebaked_local_copy_sha256": "99995ad6b992a805f87e031f6cb534a13864ee7fd660c4553ee3076ee0523125",
+  "units": "Distances in mm. Mesh proxies are geometric integrals, not calibrated measures."
+}
